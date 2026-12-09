@@ -1,0 +1,72 @@
+{"id": "C01", "family": "negation", "pair": "N01", "text": "The movie was delightful.", "label": 1, "gold_index": 3, "gold_word": "delightful"}
+{"id": "C02", "family": "negation", "pair": "N01", "text": "The movie was not delightful.", "label": 0, "gold_index": 3, "gold_word": "not"}
+{"id": "C03", "family": "negation", "pair": "N02", "text": "The film was heartwarming.", "label": 1, "gold_index": 3, "gold_word": "heartwarming"}
+{"id": "C04", "family": "negation", "pair": "N02", "text": "The film was not heartwarming.", "label": 0, "gold_index": 3, "gold_word": "not"}
+{"id": "C05", "family": "negation", "pair": "N03", "text": "The story was compelling.", "label": 1, "gold_index": 3, "gold_word": "compelling"}
+{"id": "C06", "family": "negation", "pair": "N03", "text": "The story was not compelling.", "label": 0, "gold_index": 3, "gold_word": "not"}
+{"id": "C07", "family": "negation", "pair": "N04", "text": "The documentary was informative.", "label": 1, "gold_index": 3, "gold_word": "informative"}
+{"id": "C08", "family": "negation", "pair": "N04", "text": "The documentary was not informative.", "label": 0, "gold_index": 3, "gold_word": "not"}
+{"id": "C09", "family": "negation", "pair": "N05", "text": "The comedy was hilarious.", "label": 1, "gold_index": 3, "gold_word": "hilarious"}
+{"id": "C10", "family": "negation", "pair": "N05", "text": "The comedy was not hilarious.", "label": 0, "gold_index": 3, "gold_word": "not"}
+{"id": "C11", "family": "negation", "pair": "N06", "text": "The thriller was spellbinding.", "label": 1, "gold_index": 3, "gold_word": "spellbinding"}
+{"id": "C12", "family": "negation", "pair": "N06", "text": "The thriller was not spellbinding.", "label": 0, "gold_index": 3, "gold_word": "not"}
+{"id": "C13", "family": "negation", "pair": "N07", "text": "The movie was awful.", "label": 0, "gold_index": 3, "gold_word": "awful"}
+{"id": "C14", "family": "negation", "pair": "N07", "text": "The movie was not awful.", "label": 1, "gold_index": 3, "gold_word": "not"}
+{"id": "C15", "family": "negation", "pair": "N08", "text": "The film was boring.", "label": 0, "gold_index": 3, "gold_word": "boring"}
+{"id": "C16", "family": "negation", "pair": "N08", "text": "The film was not boring.", "label": 1, "gold_index": 3, "gold_word": "not"}
+{"id": "C17", "family": "negation", "pair": "N09", "text": "The story was disappointing.", "label": 0, "gold_index": 3, "gold_word": "disappointing"}
+{"id": "C18", "family": "negation", "pair": "N09", "text": "The story was not disappointing.", "label": 1, "gold_index": 3, "gold_word": "not"}
+{"id": "C19", "family": "negation", "pair": "N10", "text": "The documentary was pointless.", "label": 0, "gold_index": 3, "gold_word": "pointless"}
+{"id": "C20", "family": "negation", "pair": "N10", "text": "The documentary was not pointless.", "label": 1, "gold_index": 3, "gold_word": "not"}
+{"id": "C21", "family": "negation", "pair": "N11", "text": "The comedy was stale.", "label": 0, "gold_index": 3, "gold_word": "stale"}
+{"id": "C22", "family": "negation", "pair": "N11", "text": "The comedy was not stale.", "label": 1, "gold_index": 3, "gold_word": "not"}
+{"id": "C23", "family": "negation", "pair": "N12", "text": "The thriller was predictable.", "label": 0, "gold_index": 3, "gold_word": "predictable"}
+{"id": "C24", "family": "negation", "pair": "N12", "text": "The thriller was not predictable.", "label": 1, "gold_index": 3, "gold_word": "not"}
+{"id": "C25", "family": "degree", "pair": "D01", "text": "The movie was very entertaining.", "label": 1, "gold_index": 3, "gold_word": "very"}
+{"id": "C26", "family": "degree", "pair": "D01", "text": "The movie was barely entertaining.", "label": 0, "gold_index": 3, "gold_word": "barely"}
+{"id": "C27", "family": "degree", "pair": "D02", "text": "The film was extremely watchable.", "label": 1, "gold_index": 3, "gold_word": "extremely"}
+{"id": "C28", "family": "degree", "pair": "D02", "text": "The film was hardly watchable.", "label": 0, "gold_index": 3, "gold_word": "hardly"}
+{"id": "C29", "family": "degree", "pair": "D03", "text": "The story was quite interesting.", "label": 1, "gold_index": 3, "gold_word": "quite"}
+{"id": "C30", "family": "degree", "pair": "D03", "text": "The story was scarcely interesting.", "label": 0, "gold_index": 3, "gold_word": "scarcely"}
+{"id": "C31", "family": "degree", "pair": "D04", "text": "The documentary was very engaging.", "label": 1, "gold_index": 3, "gold_word": "very"}
+{"id": "C32", "family": "degree", "pair": "D04", "text": "The documentary was barely engaging.", "label": 0, "gold_index": 3, "gold_word": "barely"}
+{"id": "C33", "family": "degree", "pair": "D05", "text": "The comedy was extremely amusing.", "label": 1, "gold_index": 3, "gold_word": "extremely"}
+{"id": "C34", "family": "degree", "pair": "D05", "text": "The comedy was hardly amusing.", "label": 0, "gold_index": 3, "gold_word": "hardly"}
+{"id": "C35", "family": "degree", "pair": "D06", "text": "The thriller was quite suspenseful.", "label": 1, "gold_index": 3, "gold_word": "quite"}
+{"id": "C36", "family": "degree", "pair": "D06", "text": "The thriller was scarcely suspenseful.", "label": 0, "gold_index": 3, "gold_word": "scarcely"}
+{"id": "C37", "family": "degree", "pair": "D07", "text": "The movie was very enjoyable.", "label": 1, "gold_index": 3, "gold_word": "very"}
+{"id": "C38", "family": "degree", "pair": "D07", "text": "The movie was barely enjoyable.", "label": 0, "gold_index": 3, "gold_word": "barely"}
+{"id": "C39", "family": "degree", "pair": "D08", "text": "The film was extremely convincing.", "label": 1, "gold_index": 3, "gold_word": "extremely"}
+{"id": "C40", "family": "degree", "pair": "D08", "text": "The film was hardly convincing.", "label": 0, "gold_index": 3, "gold_word": "hardly"}
+{"id": "C41", "family": "degree", "pair": "D09", "text": "The story was quite coherent.", "label": 1, "gold_index": 3, "gold_word": "quite"}
+{"id": "C42", "family": "degree", "pair": "D09", "text": "The story was scarcely coherent.", "label": 0, "gold_index": 3, "gold_word": "scarcely"}
+{"id": "C43", "family": "degree", "pair": "D10", "text": "The documentary was very informative.", "label": 1, "gold_index": 3, "gold_word": "very"}
+{"id": "C44", "family": "degree", "pair": "D10", "text": "The documentary was barely informative.", "label": 0, "gold_index": 3, "gold_word": "barely"}
+{"id": "C45", "family": "degree", "pair": "D11", "text": "The comedy was extremely funny.", "label": 1, "gold_index": 3, "gold_word": "extremely"}
+{"id": "C46", "family": "degree", "pair": "D11", "text": "The comedy was hardly funny.", "label": 0, "gold_index": 3, "gold_word": "hardly"}
+{"id": "C47", "family": "degree", "pair": "D12", "text": "The thriller was quite absorbing.", "label": 1, "gold_index": 3, "gold_word": "quite"}
+{"id": "C48", "family": "degree", "pair": "D12", "text": "The thriller was scarcely absorbing.", "label": 0, "gold_index": 3, "gold_word": "scarcely"}
+{"id": "C49", "family": "contrast", "pair": "B01", "text": "The acting was excellent, but the dialogue was wooden.", "label": 0, "gold_index": 8, "gold_word": "wooden"}
+{"id": "C50", "family": "contrast", "pair": "B01", "text": "The dialogue was wooden, but the acting was excellent.", "label": 1, "gold_index": 8, "gold_word": "excellent"}
+{"id": "C51", "family": "contrast", "pair": "B02", "text": "The story was engrossing, but the ending was disappointing.", "label": 0, "gold_index": 8, "gold_word": "disappointing"}
+{"id": "C52", "family": "contrast", "pair": "B02", "text": "The ending was disappointing, but the story was engrossing.", "label": 1, "gold_index": 8, "gold_word": "engrossing"}
+{"id": "C53", "family": "contrast", "pair": "B03", "text": "The soundtrack was beautiful, but the pacing was sluggish.", "label": 0, "gold_index": 8, "gold_word": "sluggish"}
+{"id": "C54", "family": "contrast", "pair": "B03", "text": "The pacing was sluggish, but the soundtrack was beautiful.", "label": 1, "gold_index": 8, "gold_word": "beautiful"}
+{"id": "C55", "family": "contrast", "pair": "B04", "text": "The cast was charming, but the script was tedious.", "label": 0, "gold_index": 8, "gold_word": "tedious"}
+{"id": "C56", "family": "contrast", "pair": "B04", "text": "The script was tedious, but the cast was charming.", "label": 1, "gold_index": 8, "gold_word": "charming"}
+{"id": "C57", "family": "contrast", "pair": "B05", "text": "The premise was imaginative, but the execution was clumsy.", "label": 0, "gold_index": 8, "gold_word": "clumsy"}
+{"id": "C58", "family": "contrast", "pair": "B05", "text": "The execution was clumsy, but the premise was imaginative.", "label": 1, "gold_index": 8, "gold_word": "imaginative"}
+{"id": "C59", "family": "contrast", "pair": "B06", "text": "The production was polished, but the direction was uninspired.", "label": 0, "gold_index": 8, "gold_word": "uninspired"}
+{"id": "C60", "family": "contrast", "pair": "B06", "text": "The direction was uninspired, but the production was polished.", "label": 1, "gold_index": 8, "gold_word": "polished"}
+{"id": "C61", "family": "contrast", "pair": "B07", "text": "The humor was hilarious, but the dialogue was tiresome.", "label": 0, "gold_index": 8, "gold_word": "tiresome"}
+{"id": "C62", "family": "contrast", "pair": "B07", "text": "The dialogue was tiresome, but the humor was hilarious.", "label": 1, "gold_index": 8, "gold_word": "hilarious"}
+{"id": "C63", "family": "contrast", "pair": "B08", "text": "The opening was captivating, but the ending was unsatisfying.", "label": 0, "gold_index": 8, "gold_word": "unsatisfying"}
+{"id": "C64", "family": "contrast", "pair": "B08", "text": "The ending was unsatisfying, but the opening was captivating.", "label": 1, "gold_index": 8, "gold_word": "captivating"}
+{"id": "C65", "family": "contrast", "pair": "B09", "text": "The editing was inventive, but the acting was unconvincing.", "label": 0, "gold_index": 8, "gold_word": "unconvincing"}
+{"id": "C66", "family": "contrast", "pair": "B09", "text": "The acting was unconvincing, but the editing was inventive.", "label": 1, "gold_index": 8, "gold_word": "inventive"}
+{"id": "C67", "family": "contrast", "pair": "B10", "text": "The visuals was stunning, but the story was pointless.", "label": 0, "gold_index": 8, "gold_word": "pointless"}
+{"id": "C68", "family": "contrast", "pair": "B10", "text": "The story was pointless, but the visuals was stunning.", "label": 1, "gold_index": 8, "gold_word": "stunning"}
+{"id": "C69", "family": "contrast", "pair": "B11", "text": "The film was rewatchable, but the sequel was unwatchable.", "label": 0, "gold_index": 8, "gold_word": "unwatchable"}
+{"id": "C70", "family": "contrast", "pair": "B11", "text": "The sequel was unwatchable, but the film was rewatchable.", "label": 1, "gold_index": 8, "gold_word": "rewatchable"}
+{"id": "C71", "family": "contrast", "pair": "B12", "text": "The performances was memorable, but the characters was irritating.", "label": 0, "gold_index": 8, "gold_word": "irritating"}
+{"id": "C72", "family": "contrast", "pair": "B12", "text": "The characters was irritating, but the performances was memorable.", "label": 1, "gold_index": 8, "gold_word": "memorable"}
